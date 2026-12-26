@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+
+    <menuitem id="menu_hospital_root"
+              name="HMS"
+              sequence="35"/>
+
+    <menuitem id="menu_front_desk"
+              name="Front Desk"
+              parent="menu_hospital_root"
+              sequence="10"/>
+
+    <menuitem id="menu_patients"
+              name="Patients"
+              parent="menu_front_desk"
+              action="action_hospital_patient"
+              sequence="10"/>
+
+    <menuitem id="menu_hospital_patient_readonly"
+              name="View Patients"
+              parent="menu_hospital_root"
+              action="action_hospital_read_only_patient"
+              sequence="20"/>
+
+</odoo>
