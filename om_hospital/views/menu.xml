@@ -22,4 +22,10 @@
               action="action_hospital_read_only_patient"
               sequence="20"/>
 
+    <menuitem id="menu_appointments"
+              name="Appointments"
+              parent="menu_front_desk"
+              action="action_hospital_appointment"
+              sequence="20"/>
+
 </odoo>
